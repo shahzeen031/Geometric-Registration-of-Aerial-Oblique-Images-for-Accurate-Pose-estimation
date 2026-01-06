@@ -1,0 +1,7 @@
+{
+  "total_time": 410.06973218917847,
+  "edge_processing_time": 409.90348982810974,
+  "average_time_per_edge": 0.5295910721293408,
+  "num_edges": 774,
+  "num_successful_edges": 452
+}
